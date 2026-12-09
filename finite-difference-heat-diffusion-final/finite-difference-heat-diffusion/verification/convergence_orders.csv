@@ -1,0 +1,7 @@
+study,method,observed_order,loglog_r_squared,n_refinement_levels,fit_variable
+spatial,btcs,1.9631106304220227,0.9999700049575108,4,dx_m
+spatial,crank_nicolson,1.9895322910432376,0.9999975576680598,4,dx_m
+spatial,ftcs,2.017545276609921,0.999924042587697,4,dx_m
+temporal,btcs,0.9998912302392624,0.9999999982490536,5,dt_s
+temporal,crank_nicolson,2.006956686505123,0.9999897881563673,5,dt_s
+temporal,ftcs,1.0001087995854432,0.9999999982461575,5,dt_s
