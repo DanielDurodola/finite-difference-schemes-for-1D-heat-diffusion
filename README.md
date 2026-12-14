@@ -6,6 +6,9 @@
 [![Python](https://img.shields.io/badge/python-%3E%3D3.10-blue)](#installation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25019180.svg)](https://doi.org/10.5281/zenodo.25019180)
+[![SWHID](https://archive.softwareheritage.org/badge/swh:1:dir:7ab251e71ca0182a90083bb25ad209f86f9aa320/)](https://archive.softwareheritage.org/swh:1:dir:7ab251e71ca0182a90083bb25ad209f86f9aa320/)
+
 ## Overview
 
 This repository contains an independently implemented finite-difference solver and a reproducible numerical investigation of one-dimensional transient heat diffusion in a homogeneous rod. It compares three standard time-integration schemes:
@@ -246,7 +249,24 @@ The observed convergence slopes are empirical fits over finite refinement ranges
 
 ## Citation
 
-If you use this software, cite the project using `CITATION.cff`. A manuscript citation is provided in `report/research_report.md` and the accompanying Word/PDF files. A DOI should be added only after the archived release has actually been deposited and assigned one.
+If you use this scientific software, numerical methodology,
+computational results or visualizations in your research,
+please cite:
+
+Durodola, D. O. (2026). *Finite Difference Schemes for
+1D Heat Diffusion*. Zenodo.
+
+**DOI:** [10.5281/zenodo.25019180](https://doi.org/10.5281/zenodo.25019180)
+
+## Permanent Archival and Preservation
+
+This scientific software is archived through Zenodo
+and Software Heritage to support long-term preservation,
+scientific accessibility and computational reproducibility.
+
+- **DOI:** [10.5281/zenodo.25019180](https://doi.org/10.5281/zenodo.25019180)
+- **SWHID:** `swh:1:dir:7ab251e71ca0182a90083bb25ad209f86f9aa320`
+- **[Software Heritage Archive](https://archive.softwareheritage.org/swh:1:dir:7ab251e71ca0182a90083bb25ad209f86f9aa320/)**
 
 ## Author
 
